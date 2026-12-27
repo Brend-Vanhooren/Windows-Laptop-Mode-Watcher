@@ -16,10 +16,10 @@ The "LaptopModeWatcher.ps1 script works by creating a Register-WMIEvent that tri
 To run the script manualy for testing (see all logs in color and real time) and create/register the event enter the full file path or navigate to the file location and run the script. The script will automaticly unregister an already existing event so feel free to test as many times as you want.
 ```powershell
 #Run the script:
-C:\Users\brend\OneDrive\Downloads\laptopWatcherLog.ps1
+C:\Users\user\OneDrive\Downloads\laptopWatcherLog.ps1
 
 #Or
-cd C:\Users\brend\OneDrive\Downloads\
+cd C:\Users\user\OneDrive\Downloads\
 laptopWatcherLog.ps1
 ```
 
